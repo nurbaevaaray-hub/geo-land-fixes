@@ -96,7 +96,7 @@ function renderOpen(task, state) {
   if (state.mode === "grading") {
     root.innerHTML = `
       <div class="result-banner">
-        <p data-i18n="open_grading">AI бағалауда…</p>
+        <p data-i18n="open_grading">ЖИ бағалауда…</p>
         <p style="color:var(--text-muted);margin-top:0.75rem" data-i18n="open_grading_hint">${Lang.t(
           "open_grading_hint"
         )}</p>

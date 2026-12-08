@@ -2199,3 +2199,8 @@ table.data tr:hover td {
 .acc-modal-actions { display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 0.8rem; }
 .acc-results-header { margin-top: 1rem; }
 @media (max-width: 760px) { .acc-grid { grid-template-columns: 1fr; } }
+
+/* Anchor links (#path, #topics, #rules, #mentor): keep section titles clear of the sticky nav */
+section[id] {
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
